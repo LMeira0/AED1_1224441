@@ -11,11 +11,7 @@ Uso de IA   : Saber o que tinah que fazer na funcao main e comentar o codigo.
 #include <stdio.h>
 #include <stdlib.h>
 
-// ==========================================
-// 1. ESTRUTURA DO NÓ (A "caixa" da lista)
-// ==========================================
-// Usamos 'typedef' para não precisarmos escrever 'struct no' toda vez, 
-// podendo chamar apenas de 'no'.
+
 typedef struct no {
     int valor;              // O número do vagão do trem
     struct no* proximo;     // O ponteiro que liga ao vagão de baixo na pilha
