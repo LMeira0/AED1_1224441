@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Leonardo Freire Meira
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1195
-Data        : 10/10/2026
+Data        : 03/12/2026
 Objetivo    : Construir uma árvore binária de busca e imprimir seus percursos pré, em e pós-ordem.
 Dificuldade : Em tudo.
 Uso de IA   : Saber como que tinha que fazer.
